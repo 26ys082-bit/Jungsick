@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search</title>
+<style>
+  :root {
+    --bg: #ffffff;
+    --text: #202124;
+    --border: #dfe1e5;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) {
+      --bg: #202124;
+      --text: #e8eaed;
+      --border: #5f6368;
+    }
+  }
+  * { box-sizing: border-box; }
+  html, body {
+    height: 100%;
+    margin: 0;
+  }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 28px;
+  }
+  .logo {
+    font-size: 72px;
+    font-weight: 600;
+    letter-spacing: -2px;
+  }
+  .logo span:nth-child(1) { color: #4285F4; }
+  .logo span:nth-child(2) { color: #EA4335; }
+  .logo span:nth-child(3) { color: #FBBC05; }
+  .logo span:nth-child(4) { color: #4285F4; }
+  .logo span:nth-child(5) { color: #34A853; }
+  .logo span:nth-child(6) { color: #EA4335; }
+
+  form {
+    width: 90%;
+    max-width: 580px;
+  }
+  .search-box {
+    display: flex;
+    align-items: center;
+    border: 1px solid var(--border);
+    border-radius: 24px;
+    padding: 10px 18px;
+  }
+  .search-box input {
+    flex: 1;
+    border: none;
+    outline: none;
+    background: transparent;
+    color: var(--text);
+    font-size: 16px;
+  }
+  .buttons {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+    justify-content: center;
+  }
+  .buttons button {
+    background: #f8f9fa;
+    border: 1px solid #f8f9fa;
+    border-radius: 4px;
+    color: #3c4043;
+    font-size: 14px;
+    padding: 10px 16px;
+    cursor: pointer;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root:not([data-theme="light"]) .buttons button {
+      background: #303134;
+      border-color: #303134;
+      color: #e8eaed;
+    }
+  }
+</style>
+</head>
+<body>
+
+  <div class="logo">
+    <span>S</span><span>e</span><span>a</span><span>r</span><span>c</span><span>h</span>
+  </div>
+
+  <form onsubmit="return false;">
+    <div class="search-box">
+      <input type="text" placeholder="검색어를 입력하세요" />
+    </div>
+    <div class="buttons">
+      <button type="button">검색</button>
+      <button type="button">실행</button>
+    </div>
+  </form>
+
+  <script>
+    // ============================================
+    // 여기에 페이지가 열리자마자 실행할 코드를 넣으세요.
+    // 이 <script> 태그 안의 코드는 이 HTML 파일이
+    // 브라우저에서 열리는 즉시 자동으로 실행됩니다.
+    // ============================================
+
+    // 예시: console.log("페이지 로드됨");
+
+  </script>
+
+</body>
+</html>
